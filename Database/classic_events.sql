@@ -39,7 +39,7 @@ CREATE TABLE `admin` (
 --
 
 INSERT INTO `admin` (`id`, `nm`, `pswd`) VALUES
-(1, 'Drashti', 'sabhaya');
+(1, 'admin', '1234');
 
 -- --------------------------------------------------------
 
